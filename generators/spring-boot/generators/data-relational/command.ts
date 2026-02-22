@@ -33,7 +33,7 @@ const command = {
         type: String,
         hide: true,
       },
-      choices: ['postgresql', 'mysql', 'mariadb', 'oracle', 'mssql'],
+      choices: ['postgresql', 'mysql', 'mariadb', 'oracle', 'mssql', 'h2Disk', 'h2Memory'],
       scope: 'storage',
     },
   },

@@ -19,7 +19,7 @@ const commonConfig = { databaseType, baseName: 'jhipster', nativeLanguage: 'en',
 const { NO: NO_CACHE_PROVIDER, EHCACHE, CAFFEINE, HAZELCAST, INFINISPAN, MEMCACHED, REDIS } = cacheTypes;
 
 let sqlSamples = extendMatrix(buildServerMatrix(), {
-  prodDatabaseType: [POSTGRESQL, MARIADB, MYSQL, MSSQL, ORACLE],
+  prodDatabaseType: [POSTGRESQL, MARIADB, MYSQL, MSSQL, ORACLE, H2_DISK, H2_MEMORY],
   enableHibernateCache: [false, true],
 });
 

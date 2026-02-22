@@ -80,6 +80,14 @@ export const R2DBC_DB_OPTIONS = [
     value: databaseTypes.MSSQL,
     name: 'Microsoft SQL Server',
   },
+  {
+    value: databaseTypes.H2_DISK,
+    name: 'H2 with disk-based persistence',
+  },
+  {
+    value: databaseTypes.H2_MEMORY,
+    name: 'H2 with in-memory persistence',
+  },
 ];
 
 export const SQL_DB_OPTIONS = [
@@ -102,6 +110,14 @@ export const SQL_DB_OPTIONS = [
   {
     value: databaseTypes.MSSQL,
     name: 'Microsoft SQL Server',
+  },
+  {
+    value: databaseTypes.H2_DISK,
+    name: 'H2 with disk-based persistence',
+  },
+  {
+    value: databaseTypes.H2_MEMORY,
+    name: 'H2 with in-memory persistence',
   },
 ] as { value: string; name: string }[];
 

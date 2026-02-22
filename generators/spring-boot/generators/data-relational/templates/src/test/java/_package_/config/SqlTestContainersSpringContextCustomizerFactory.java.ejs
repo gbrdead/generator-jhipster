@@ -70,9 +70,9 @@ public class SqlTestContainersSpringContextCustomizerFactory implements ContextC
                              * ((DefaultListableBeanFactory)beanFactory).registerDisposableBean(containerClass.getName(), prodTestcontainer);
                              */
                         } catch (ClassNotFoundException e) {
-                            throw new RuntimeException(e);
                         }
                     }
+                    if (null != prodTestcontainer) {
     <%_ if (reactive) { _%>
                     testValues = testValues.and("spring.r2dbc.url=" + prodTestcontainer.getTestContainer().getJdbcUrl().replace("jdbc", "r2dbc")<% if (prodDatabaseTypeMariadb) { %>.replace("mariadb", "mysql")<% } else if (prodDatabaseTypeMssql) { %>.replace(";encrypt=false", "")<% } %> + "<%- prodDatabaseExtraOptions %>");
                     testValues = testValues.and("spring.r2dbc.username=" + prodTestcontainer.getTestContainer().getUsername());
@@ -83,6 +83,7 @@ public class SqlTestContainersSpringContextCustomizerFactory implements ContextC
                     testValues = testValues.and("spring.datasource.username=" + prodTestcontainer.getTestContainer().getUsername());
                     testValues = testValues.and("spring.datasource.password=" + prodTestcontainer.getTestContainer().getPassword());
     <%_ } _%>
+                    }
                 }
                 testValues.applyTo(context);
             }

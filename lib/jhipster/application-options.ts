@@ -191,6 +191,8 @@ export const jhipsterOptionValues = {
   },
   [optionNames.PACKAGE_NAME]: 'com.mycompany.myapp',
   [optionNames.PROD_DATABASE_TYPE]: {
+    [H2_DISK]: H2_DISK,
+    [H2_MEMORY]: H2_MEMORY,
     [MYSQL]: MYSQL,
     [MARIADB]: MARIADB,
     [POSTGRESQL]: POSTGRESQL,

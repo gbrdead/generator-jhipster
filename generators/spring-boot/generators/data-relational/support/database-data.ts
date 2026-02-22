@@ -66,7 +66,7 @@ const h2GetProdDatabaseData = (
   }
   if (H2_DISK === databaseType) {
     if (!localDirectory && !buildDirectory) {
-      throw new Error(`'localDirectory' option should be provided for ${databaseType} databaseType`);
+      localDirectory = '.';
     }
     if (localDirectory) {
       localDirectory = `${localDirectory}/`;

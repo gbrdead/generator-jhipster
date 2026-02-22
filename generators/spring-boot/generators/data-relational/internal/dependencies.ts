@@ -105,6 +105,16 @@ export const javaSqlDatabaseArtifacts = {
     jdbc: { groupId: 'com.h2database', artifactId: 'h2' },
     r2dbc: { groupId: 'io.r2dbc', artifactId: 'r2dbc-h2' },
   },
+  h2Disk: {
+    jdbc: { groupId: 'com.h2database', artifactId: 'h2' },
+    r2dbc: { groupId: 'io.r2dbc', artifactId: 'r2dbc-h2' },
+    testContainer: { groupId: 'org.testcontainers', artifactId: 'testcontainers', scope: 'test' },
+  },
+  h2Memory: {
+    jdbc: { groupId: 'com.h2database', artifactId: 'h2' },
+    r2dbc: { groupId: 'io.r2dbc', artifactId: 'r2dbc-h2' },
+    testContainer: { groupId: 'org.testcontainers', artifactId: 'testcontainers', scope: 'test' },
+  },
 } as const satisfies Record<string, DatabaseArtifact>;
 
 export const getH2MavenDefinition = ({
